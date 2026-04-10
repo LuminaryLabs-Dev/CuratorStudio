@@ -1,0 +1,196 @@
+{"reproductions":"<h3>If Digital Images Are Displaying</h3>\n\n<p>You can download online images yourself.  Alternatively, you can purchase copies of various types through Library of Congress Duplication Services.</p>\n\n<p>HABS/HAER/HALS materials have generally been scanned at high resolution that is suitable for most publication purposes (see <a href=\"/ppoc/hh/resources/digitizing.html\">Digitizing the Collection</a> for further details about the digital images).</p>\n\n<ul>\n<p>\n<li><strong>Photographs--</strong>All photographs are printed from digital files to preserve the fragile originals.\n</li>\n<ul>\n<li>Make note of the Call Number and Item Number that appear under the photograph in the multiple-image display (e.g., HAER, NY,52-BRIG,4-2).\n</li>\n<li>If possible, include a printout of the photograph.\n</li>\n</ul>\n</p>\n\n<p>\n<li><strong>Drawings--</strong>All drawings are printed from digital files to preserve the fragile originals.\n</li>\n<ul>\n<li>Make note of the Survey Number (e.g., HAER NY - 143) and Sheet Number (e.g., &quot;Sheet 1 of 4&quot;), which appear on the edge of the drawing. (NOTE: These numbers are visible in the Tiff &quot;Reference Image&quot; display.)\n</li>\n<li>If possible, include a printout of the drawing. \n</li>\n</ul>\n</p>\n\n<p>\n<li><strong>Data Pages</strong>\n</li>\n<ul>\n<li>Make note of the Call Number in the catalog record.\n</li>\n</ul>\n</p>\n</ul>\n\n<h3>If Digital Images Are Not Displaying</h3>\n\n<p>In the rare case that a digital image for HABS/HAER/HALS documentation is not displaying online, select images for reproduction through one of these methods:</p>\n<ul>\n<p>\n<li>Visit the Prints & Photographs Reading Room and request to view the group (general information about service in the reading room is available at: <a href=\"https://www.loc.gov/rr/print/info/001_ref.html\">http://www.loc.gov/rr/print/info/001_ref.html</a>). It is best to contact reference staff in advance (see: <a href=\"https://www.loc.gov/rr/print/address.html\">http://www.loc.gov/rr/print/address.html</a>) to make sure the material is on site.  OR\n</li>\n</p>\n\n<p>\n<li>P&amp;P reading room staff can provide up to 15 quick copies of items per calendar year (many original items in the holdings are too old or fragile to make such copies, but generally HABS/HAER/HALS materials are in good enough condition to be placed on photocopy machines). For assistance, see our <a href=\"https://www.loc.gov/rr/askalib/ask-print.html\">Ask a Librarian</a> page OR\n</li>\n</p>\n\n<p>\n<li>Hire a freelance researcher to do further selection for you (a list of researchers in available at: <a href=\"https://www.loc.gov/rr/print/resource/013_pic.html\">http://www.loc.gov/rr/print/resource/013_pic.html</a>).\n</li>\n</p>\n\n<p>\n<li>You can purchase copies of various types, including quick copies, through Library of Congress Duplication Services (price lists, contact information, and order forms for Library of Congress Duplication Services are available on the <a href=\"https://www.loc.gov/duplicationservices/\">Duplication Services Web site</a>):\n</li>\n</p>\n\n<ul>\n<li>Make note of the Call Number listed above. \n</li>\n<li>Look at the Medium field above. If it lists more than one item: \n</li>\n<ul>\n<li>The entire group can be ordered as photocopies or high-quality copies. \n</li>\n<li>All the items in a particular medium (e.g., all drawings, all photographs) can be ordered as photocopies or high-quality copies.   \n</li>\n</ul>\n</ul>\n</ul>",
+"item":{
+    "source_created": "1970-01-01T00:00:00Z", 
+    "restriction": null, 
+    "other_number": null, 
+    "resource_links": [
+        "https://cdn.loc.gov/master/pnp/habshaer/al/al0000/al0040/data/al0040data.pdf", 
+        "https://cdn.loc.gov/master/pnp/habshaer/al/al0000/al0040/supp/al0040supp.pdf", 
+        "https://www.loc.gov:8081/pictures/search/?q=Photograph: al0040&fi=number&op=PHRASE&va=exact&co =hh&st=gallery&sg = true"
+    ], 
+    "title": "Earl Smith House, Commerce & Pine Streets, Greenville, Butler County, AL", 
+    "related_items": [], 
+    "medium_brief": "Photo(s): 9", 
+    "service_medium": "https://cdn.loc.gov/service/pnp/habshaer/al/al0000/al0040/photos/007686pr.jpg?q=al0040.photos.007686p&c=9&st=gallery", 
+    "collections": [
+        {
+            "code": "hh", 
+            "link": "https://www.loc.gov/pictures/collection/hh/", 
+            "title": "Historic American Buildings Survey/Historic American Engineering Record/Historic American Landscapes Survey"
+        }, 
+        {
+            "code": "ammem", 
+            "link": "https://memory.loc.gov/", 
+            "title": "American Memory"
+        }
+    ], 
+    "part_of_group": "Survey Number al0040", 
+    "stmt_of_responsibility": null, 
+    "other_titles": "Dunklin-Smith House\nWaller House\nBurnett-Dunklin-Smith House", 
+    "link": "https://www.loc.gov/pictures/item/al0040/", 
+    "other_control_numbers": [], 
+    "notes": [
+        {
+            "note": "HABS AL-691", 
+            "label": "Survey number"
+        }, 
+        {
+            "note": "ca. 1845 Initial Construction", 
+            "label": "Building/structure dates"
+        }
+    ], 
+    "modified": "2024-12-13T16:04:13Z", 
+    "summary": null, 
+    "formats": [], 
+    "marc": null, 
+    "mediums": [
+        {
+            "medium": "9", 
+            "label": "Photo(s)"
+        }
+    ], 
+    "group_has_items": false, 
+    "thumb_gallery": "https://cdn.loc.gov/service/pnp/habshaer/al/al0000/al0040/photos/007686p_150px.jpg?q=al0040.photos.007686p&c=9&st=gallery", 
+    "rights_information": "No known restrictions on images made by the U.S. Government; images     copied from other sources may be restricted.    http://www.loc.gov/rr/print/res/114_habs.html", 
+    "display_offsite": true, 
+    "related_names": [], 
+    "created_published": "Documentation compiled after 1933", 
+    "title_translation": null, 
+    "id": "al0040", 
+    "contents": null, 
+    "raw_collections": [
+        "diof", 
+        "hh", 
+        "survey"
+    ], 
+    "call_number": "HABS ALA,7-GRENV,2-", 
+    "sort_date": null, 
+    "subjects": [
+        {
+            "link": "https://www.loc.gov/pictures/related/?fi=subject&q=houses&co=hh", 
+            "title": "houses"
+        }, 
+        {
+            "link": "https://www.loc.gov/pictures/related/?fi=subject&q=iron%20balconies&co=hh", 
+            "title": "iron balconies"
+        }
+    ], 
+    "source_modified": "2016-04-16T19:03:00Z", 
+    "part_of": "Historic American Buildings Survey (Library of Congress)", 
+    "terms": [], 
+    "reproduction_number": null, 
+    "repository": "Library of Congress Prints and Photographs Division Washington,      D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print", 
+    "service_low": "https://cdn.loc.gov/service/pnp/habshaer/al/al0000/al0040/photos/007686p_150px.jpg?q=al0040.photos.007686p&c=9&st=gallery", 
+    "date": "Documentation compiled after 1933", 
+    "created": "2016-04-16T19:03:53Z", 
+    "control_number": "al0040", 
+    "place": [
+        {
+            "latitude": "", 
+            "link": "https://www.loc.gov/pictures/related/?fi=place&q=Alabama--Butler%20County--Greenville&co=hh", 
+            "longitude": "", 
+            "title": "Alabama -- Butler County -- Greenville"
+        }
+    ], 
+    "creators": [
+        {
+            "link": "https://www.loc.gov/pictures/related/?fi=name&q=Historic%20American%20Buildings%20Survey&co=hh", 
+            "role": "creator", 
+            "title": "Historic American Buildings Survey"
+        }
+    ], 
+    "created_published_date": "Documentation compiled after 1933"
+},
+"thesaurus_entry":null,
+"resources":[
+    {
+        "note": "Photograph", 
+        "medium": null, 
+        "largest": null, 
+        "largest_s": 0, 
+        "url": "https://www.loc.gov:8081/pictures/search/?q=Photograph: al0040&fi=number&op=PHRASE&va=exact&co =hh&st=gallery&sg = true", 
+        "medium_s": 0, 
+        "small_s": 4679, 
+        "large": null, 
+        "item": "al0040-data.1", 
+        "larger_s": 0, 
+        "large_s": 0, 
+        "external": "/pictures/search/?q=Photograph: al0040&fi=number&op=PHRASE&va=exact&co =hh&st=gallery&sg = true", 
+        "larger": null, 
+        "aggregate": "hhh", 
+        "small": "https://cdn.loc.gov/service/pnp/habshaer/al/al0000/al0040/photos/007686p_150px.jpg", 
+        "id": "hhh.linkal0040-data.1", 
+        "link": "/pictures/search/?q=Photograph: al0040&fi=number&op=PHRASE&va=exact&co =hh&st=gallery&sg = true"
+    }, 
+    {
+        "note": "pdf version of data pages", 
+        "medium": null, 
+        "largest": null, 
+        "largest_s": 0, 
+        "url": "https://cdn.loc.gov/master/pnp/habshaer/al/al0000/al0040/data/al0040data.pdf", 
+        "medium_s": 0, 
+        "small_s": 26310, 
+        "large": null, 
+        "item": "al0040data", 
+        "larger_s": 0, 
+        "large_s": 0, 
+        "external": null, 
+        "larger": null, 
+        "aggregate": "hhh", 
+        "small": "https://cdn.loc.gov/master/pnp/habshaer/al/al0000/al0040/data/al0040data.pdf", 
+        "id": "hhh.al0040data", 
+        "link": "https://www.loc.gov/pictures/resource/hhh.al0040data/?co=hh"
+    }, 
+    {
+        "note": "pdf version of supplemental pages", 
+        "medium": null, 
+        "largest": null, 
+        "largest_s": 0, 
+        "url": "https://cdn.loc.gov/master/pnp/habshaer/al/al0000/al0040/supp/al0040supp.pdf", 
+        "medium_s": 0, 
+        "small_s": 43080, 
+        "large": null, 
+        "item": "al0040supp", 
+        "larger_s": 0, 
+        "large_s": 0, 
+        "external": null, 
+        "larger": null, 
+        "aggregate": "hhh", 
+        "small": "https://cdn.loc.gov/master/pnp/habshaer/al/al0000/al0040/supp/al0040supp.pdf", 
+        "id": "hhh.al0040supp", 
+        "link": "https://www.loc.gov/pictures/resource/hhh.al0040supp/?co=hh"
+    }
+],
+"links":{
+    "json": "https://www.loc.gov/pictures/collection/hh/item/al0040/?fo=json", 
+    "html": "https://www.loc.gov/pictures/collection/hh/item/al0040/"
+},
+"related":{
+    "lot_link": null, 
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=hh&pk=al0040&st=gallery&sb=call_number#focus", 
+    "survey_link": null, 
+    "group_record": null
+},
+"unrestricted":true,
+"collection":{
+    "digitized": "Most", 
+    "code": "hh", 
+    "display_offsite": "Yes", 
+    "thumb_large_item": "", 
+    "title": "Historic American Buildings Survey/Historic American Engineering Record/Historic American Landscapes Survey", 
+    "banner_item": "https://www.loc.gov/pictures/item/WV0020/", 
+    "brief": "Measured drawings, photographs, and written historical and architectural information for structures and sites dating from the 17th-20th centuries in the U.S. and its territories.", 
+    "banner_title": "Chapline Street Row Historic District. Mark L. Hall, Ed Freeman, ca. 1976.", 
+    "thumb_item": "xx", 
+    "home_link": "https://www.loc.gov/pictures/collection/hh/", 
+    "from_date": "1930", 
+    "view_all": "https://www.loc.gov/pictures/search?st=grid&co=hh", 
+    "link": "https://www.loc.gov/pictures/collection/hh/", 
+    "to_date": "2010", 
+    "extent": "Documentation for more than 43,000 sites and structures; records being added.", 
+    "thumb_featured": "https://www.loc.gov/pictures/static/data/hh/featured.png", 
+    "rights": "https://www.loc.gov/rr/print/res/114_habs.html", 
+    "thumb_large": "https://www.loc.gov/pictures/static/data/hh/thumb_large.png", 
+    "banner": "https://www.loc.gov/pictures/static/data/hh/banner.jpg", 
+    "thumb": "https://www.loc.gov/pictures/static/data/hh/thumb.png"
+}}

@@ -1,0 +1,811 @@
+{"search":{
+    "field": null, 
+    "hits": 1502, 
+    "sort_order": null, 
+    "do_facets": true, 
+    "focus_item": null, 
+    "query": "smith house", 
+    "type": "search", 
+    "sort_by": null
+},
+"focus":null,
+"views":{
+    "current": "list", 
+    "grid": "https://www.loc.gov/pictures/search/?q=smith+house&co=hh&st=grid", 
+    "list": "https://www.loc.gov/pictures/search/?q=smith+house&co=hh", 
+    "gallery": "https://www.loc.gov/pictures/search/?q=smith+house&co=hh&st=gallery", 
+    "slideshow": "https://www.loc.gov/pictures/search/?q=smith+house&co=hh&st=slideshow"
+},
+"facets":[
+    {
+        "type": "displayed", 
+        "filters": [
+            {
+                "count": 1485, 
+                "on": "https://www.loc.gov/pictures/search/?q=smith+house&fa=displayed%3Aanywhere&sp=1&co=hh&fo=json", 
+                "selected": false, 
+                "off": "https://www.loc.gov/pictures/search/?q=smith+house&sp=1&co=hh&fo=json", 
+                "title": "Larger image available anywhere"
+            }, 
+            {
+                "count": 0, 
+                "on": "https://www.loc.gov/pictures/search/?q=smith+house&fa=displayed%3Alc_only&sp=1&co=hh&fo=json", 
+                "selected": false, 
+                "off": "https://www.loc.gov/pictures/search/?q=smith+house&sp=1&co=hh&fo=json", 
+                "title": "Larger image available only at the Library of Congress"
+            }, 
+            {
+                "count": 17, 
+                "on": "https://www.loc.gov/pictures/search/?q=smith+house&fa=displayed%3Anot_digitized&sp=1&co=hh&fo=json", 
+                "selected": false, 
+                "off": "https://www.loc.gov/pictures/search/?q=smith+house&sp=1&co=hh&fo=json", 
+                "title": "Not Digitized"
+            }, 
+            {
+                "count": 583, 
+                "on": "https://www.loc.gov/pictures/search/?q=smith+house&fa=displayed%3Asurveys_only&sp=1&co=hh&fo=json", 
+                "selected": false, 
+                "off": "https://www.loc.gov/pictures/search/?q=smith+house&sp=1&co=hh&fo=json", 
+                "title": "Surveys only"
+            }
+        ], 
+        "title": "displayed"
+    }
+],
+"links":{
+    "json": "https://www.loc.gov/pictures/search/?co=hh&q=smith%20house&fo=json", 
+    "html": "https://www.loc.gov/pictures/search/?co=hh&q=smith%20house", 
+    "rss": "https://www.loc.gov/pictures/search/?co=hh&q=smith%20house&fo=rss"
+},
+"suggestions":{
+    "possible": []
+},
+"pages":{
+    "current": 1, 
+    "next": "https://www.loc.gov/pictures/search/?q=smith+house&sp=2&co=hh", 
+    "perpage": 20, 
+    "last": "https://www.loc.gov/pictures/search/?q=smith+house&sp=75&co=hh", 
+    "page_list": [
+        {
+            "url": null, 
+            "number": 1
+        }, 
+        {
+            "url": "https://www.loc.gov/pictures/search/?q=smith+house&sp=2&co=hh", 
+            "number": 2
+        }, 
+        {
+            "url": "https://www.loc.gov/pictures/search/?q=smith+house&sp=3&co=hh", 
+            "number": 3
+        }, 
+        {
+            "url": "https://www.loc.gov/pictures/search/?q=smith+house&sp=4&co=hh", 
+            "number": 4
+        }, 
+        {
+            "url": "https://www.loc.gov/pictures/search/?q=smith+house&sp=5&co=hh", 
+            "number": 5
+        }, 
+        {
+            "url": "https://www.loc.gov/pictures/search/?q=smith+house&sp=6&co=hh", 
+            "number": "..."
+        }, 
+        {
+            "url": "https://www.loc.gov/pictures/search/?q=smith+house&sp=75&co=hh", 
+            "number": 75
+        }
+    ], 
+    "previous": null, 
+    "total": 75, 
+    "results": "1 - 20", 
+    "first": null
+},
+"collection":{
+    "digitized": "Most", 
+    "code": "hh", 
+    "display_offsite": "Yes", 
+    "thumb_large_item": "", 
+    "title": "Historic American Buildings Survey/Historic American Engineering Record/Historic American Landscapes Survey", 
+    "banner_item": "https://www.loc.gov/pictures/item/WV0020/", 
+    "brief": "Measured drawings, photographs, and written historical and architectural information for structures and sites dating from the 17th-20th centuries in the U.S. and its territories.", 
+    "banner_title": "Chapline Street Row Historic District. Mark L. Hall, Ed Freeman, ca. 1976.", 
+    "thumb_item": "xx", 
+    "home_link": "https://www.loc.gov/pictures/collection/hh/", 
+    "from_date": "1930", 
+    "view_all": "https://www.loc.gov/pictures/search?st=grid&co=hh", 
+    "link": "https://www.loc.gov/pictures/collection/hh/", 
+    "to_date": "2010", 
+    "extent": "Documentation for more than 43,000 sites and structures; records being added.", 
+    "thumb_featured": "https://www.loc.gov/pictures/static/data/hh/featured.png", 
+    "rights": "https://www.loc.gov/rr/print/res/114_habs.html", 
+    "thumb_large": "https://www.loc.gov/pictures/static/data/hh/thumb_large.png", 
+    "banner": "https://www.loc.gov/pictures/static/data/hh/banner.jpg", 
+    "thumb": "https://www.loc.gov/pictures/static/data/hh/thumb.png"
+},
+"results":[
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 1, 
+        "medium": "9", 
+        "reproduction_number": null, 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/al0040/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/al0040/resource/"
+        }, 
+        "title": "Earl Smith House, Commerce & Pine Streets, Greenville, Butler County, AL", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0000/al0040/photos/007686pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0000/al0040/photos/007686p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0000/al0040/photos/007686p_150px.jpg"
+        }, 
+        "created": "2016-04-16T19:03:53Z", 
+        "modified": "2024-12-13T16:04:13Z", 
+        "collection": [
+            "diof", 
+            "hh", 
+            "survey"
+        ], 
+        "creator": "Historic American Buildings Survey", 
+        "call_number": "HABS ALA,7-GRENV,2-", 
+        "medium_brief": "Photo(s): 9", 
+        "source_modified": "2016-04-16T19:03:00Z", 
+        "pk": "al0040", 
+        "created_published_date": "Documentation compiled after 1933", 
+        "subjects": [
+            "houses", 
+            "iron balconies"
+        ]
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 2, 
+        "medium": "10", 
+        "reproduction_number": null, 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/al0246/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/al0246/resource/"
+        }, 
+        "title": "Walker House, 300 Center Street, Birmingham, Jefferson County, AL", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0200/al0246/photos/002840pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0200/al0246/photos/002840p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0200/al0246/photos/002840p_150px.jpg"
+        }, 
+        "created": "2016-04-16T19:20:00Z", 
+        "modified": "2024-12-13T16:04:58Z", 
+        "collection": [
+            "diof", 
+            "hh", 
+            "survey"
+        ], 
+        "creator": "Historic American Buildings Survey", 
+        "call_number": "HABS ALA,37-BIRM,2-", 
+        "medium_brief": "Photo(s): 10, Data Page(s): 3", 
+        "source_modified": "2016-04-16T19:20:00Z", 
+        "pk": "al0246", 
+        "created_published_date": "Documentation compiled after 1933", 
+        "subjects": [
+            "houses", 
+            "outbuildings", 
+            "Greek Revival architectural elements", 
+            "wells"
+        ]
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 3, 
+        "medium": "1", 
+        "reproduction_number": null, 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/ri0259/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/ri0259/resource/"
+        }, 
+        "title": "Reverend Francis Smith House, 35 Benefit Street, Providence, Providence County, RI", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ri/ri0200/ri0259/photos/146029pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ri/ri0200/ri0259/photos/146029p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ri/ri0200/ri0259/photos/146029p_150px.jpg"
+        }, 
+        "created": "2016-04-18T03:37:02Z", 
+        "modified": "2024-12-13T17:35:00Z", 
+        "collection": [
+            "diof", 
+            "hh", 
+            "survey"
+        ], 
+        "creator": "Historic American Buildings Survey", 
+        "call_number": "HABS RI,4-PROV,46-", 
+        "medium_brief": "Photo(s): 1, Data Page(s): 5", 
+        "source_modified": "2016-04-18T03:37:00Z", 
+        "pk": "ri0259", 
+        "created_published_date": "Documentation compiled after 1933", 
+        "subjects": [
+            "houses", 
+            "wood structural frames", 
+            "L-plan buildings", 
+            "2 stories", 
+            "mansard roofs", 
+            "hoods", 
+            "dormers"
+        ]
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 4, 
+        "medium": "11", 
+        "reproduction_number": null, 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/al0188/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/al0188/resource/"
+        }, 
+        "title": "A. W. Smith House, 220 Main Street, Eutaw, Greene County, AL", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0100/al0188/photos/002381pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0100/al0188/photos/002381p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0100/al0188/photos/002381p_150px.jpg"
+        }, 
+        "created": "2016-04-16T19:14:42Z", 
+        "modified": "2024-12-13T16:04:43Z", 
+        "collection": [
+            "diof", 
+            "hh", 
+            "survey"
+        ], 
+        "creator": "Historic American Buildings Survey", 
+        "call_number": "HABS ALA,32-EUTA,9-", 
+        "medium_brief": "Photo(s): 11, Data Page(s): 2", 
+        "source_modified": "2016-04-16T19:14:00Z", 
+        "pk": "al0188", 
+        "created_published_date": "Documentation compiled after 1933", 
+        "subjects": [
+            "houses", 
+            "outbuildings", 
+            "schools", 
+            "wells", 
+            "servants' quarters", 
+            "corn cribs"
+        ]
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 5, 
+        "medium": "18", 
+        "reproduction_number": null, 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/al0651/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/al0651/resource/"
+        }, 
+        "title": "Harris-Smith House, Church & Catoma Streets, Montgomery, Montgomery County, AL", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0600/al0651/photos/005886pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0600/al0651/photos/005886p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0600/al0651/photos/005886p_150px.jpg"
+        }, 
+        "created": "2016-04-16T19:57:25Z", 
+        "modified": "2024-12-13T16:06:55Z", 
+        "collection": [
+            "diof", 
+            "hh", 
+            "survey"
+        ], 
+        "creator": "Historic American Buildings Survey", 
+        "call_number": "HABS ALA,51-MONG,10-", 
+        "medium_brief": "Photo(s): 18", 
+        "source_modified": "2016-04-16T19:57:00Z", 
+        "pk": "al0651", 
+        "created_published_date": "Documentation compiled after 1933", 
+        "subjects": [
+            "houses", 
+            "iron railings", 
+            "slave quarters", 
+            "outbuildings"
+        ]
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 6, 
+        "medium": "4 x 5 in.", 
+        "reproduction_number": "HABS NC,42-SCON.V,1--2", 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/nc0249.photos.102244p/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/nc0249.photos.102244p/resource/"
+        }, 
+        "title": "Historic American Buildings Survey, SMITH HOUSE - Smith House, State Route 1118, Scotland Neck, Halifax County, NC", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nc/nc0200/nc0249/photos/102244pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nc/nc0200/nc0249/photos/102244p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nc/nc0200/nc0249/photos/102244p_150px.jpg"
+        }, 
+        "created": "2016-04-17T00:00:00Z", 
+        "modified": "2016-04-17T00:00:00Z", 
+        "collection": [
+            "diof", 
+            "hh"
+        ], 
+        "creator": null, 
+        "call_number": "HABS NC,42-SCON.V,1--2", 
+        "medium_brief": "4 x 5 in.", 
+        "source_modified": "2016-04-17T00:00:00Z", 
+        "pk": "nc0249.photos.102244p", 
+        "created_published_date": "", 
+        "subjects": null
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 7, 
+        "medium": "4 x 5 in.", 
+        "reproduction_number": "HABS NC,42-SCON.V,1--3", 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/nc0249.photos.102245p/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/nc0249.photos.102245p/resource/"
+        }, 
+        "title": "Historic American Buildings Survey, SMITH HOUSE - Smith House, State Route 1118, Scotland Neck, Halifax County, NC", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nc/nc0200/nc0249/photos/102245pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nc/nc0200/nc0249/photos/102245p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nc/nc0200/nc0249/photos/102245p_150px.jpg"
+        }, 
+        "created": "2016-04-17T00:00:00Z", 
+        "modified": "2016-04-17T00:00:00Z", 
+        "collection": [
+            "diof", 
+            "hh"
+        ], 
+        "creator": null, 
+        "call_number": "HABS NC,42-SCON.V,1--3", 
+        "medium_brief": "4 x 5 in.", 
+        "source_modified": "2016-04-17T00:00:00Z", 
+        "pk": "nc0249.photos.102245p", 
+        "created_published_date": "", 
+        "subjects": null
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 8, 
+        "medium": "4 x 5 in.", 
+        "reproduction_number": "HABS GA-2278-1", 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/ga0691.photos.208459p/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/ga0691.photos.208459p/resource/"
+        }, 
+        "title": "VIEW OF THE SMITH HOUSE FROM ADAIR STREET FACING SOUTHWEST. - Smith House, 120 Adair Street, Savannah, Chatham County, GA", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ga/ga0600/ga0691/photos/208459pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ga/ga0600/ga0691/photos/208459p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ga/ga0600/ga0691/photos/208459p_150px.jpg"
+        }, 
+        "created": "2020-03-20T00:00:00Z", 
+        "modified": "2020-03-20T00:00:00Z", 
+        "collection": [
+            "diof", 
+            "hh"
+        ], 
+        "creator": "Hall, Andrew Sr.", 
+        "call_number": "HABS GA-2278-1", 
+        "medium_brief": "4 x 5 in.", 
+        "source_modified": "2020-03-20T00:00:00Z", 
+        "pk": "ga0691.photos.208459p", 
+        "created_published_date": "1993", 
+        "subjects": null
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 9, 
+        "medium": "4 x 5 in.", 
+        "reproduction_number": "HABS GA-2278-2", 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/ga0691.photos.208460p/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/ga0691.photos.208460p/resource/"
+        }, 
+        "title": "VIEW OF THE SMITH HOUSE FROM THE NORTHEAST FACING SOUTHWEST. - Smith House, 120 Adair Street, Savannah, Chatham County, GA", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ga/ga0600/ga0691/photos/208460pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ga/ga0600/ga0691/photos/208460p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ga/ga0600/ga0691/photos/208460p_150px.jpg"
+        }, 
+        "created": "2020-03-20T00:00:00Z", 
+        "modified": "2020-03-20T00:00:00Z", 
+        "collection": [
+            "diof", 
+            "hh"
+        ], 
+        "creator": "Hall, Andrew Sr.", 
+        "call_number": "HABS GA-2278-2", 
+        "medium_brief": "4 x 5 in.", 
+        "source_modified": "2020-03-20T00:00:00Z", 
+        "pk": "ga0691.photos.208460p", 
+        "created_published_date": "1993", 
+        "subjects": null
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 10, 
+        "medium": "5 x 7 in.", 
+        "reproduction_number": "HABS ALA,49-MOBI,197--1", 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/al0574.photos.004474p/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/al0574.photos.004474p/resource/"
+        }, 
+        "title": "1.  Historic American Buildings Survey E. W. Russell, Photographer, September 15, 1936 SIDNEY SMITH PLACE - 203 GOVERNMENT ST., FRONT ELEVATION - Sidney Smith House (Iron Gate & Balcony), 203 Government Street, Mobile, Mobile County, AL", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0500/al0574/photos/004474pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0500/al0574/photos/004474p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0500/al0574/photos/004474p_150px.jpg"
+        }, 
+        "created": "2020-03-20T00:00:00Z", 
+        "modified": "2020-03-20T00:00:00Z", 
+        "collection": [
+            "diof", 
+            "hh"
+        ], 
+        "creator": null, 
+        "call_number": "HABS ALA,49-MOBI,197--1", 
+        "medium_brief": "5 x 7 in.", 
+        "source_modified": "2020-03-20T00:00:00Z", 
+        "pk": "al0574.photos.004474p", 
+        "created_published_date": "", 
+        "subjects": null
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 11, 
+        "medium": "3", 
+        "reproduction_number": null, 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/ga1203/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/ga1203/resource/"
+        }, 
+        "title": "Lathemtown Historic District, Samuel G. and Alice W. Smith House, 11501 Cumming Highway (State Route 20), Lathemtown, Cherokee County, GA", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://www.loc.gov/pictures/static/images/item/500x500_notdigitized.png", 
+            "square": "https://www.loc.gov/pictures/static/data/media/ga1/ga1203/ga1203.ph/ga1203.photos.1/square.jpg", 
+            "thumb": "https://www.loc.gov/pictures/static/data/media/ga1/ga1203/ga1203.ph/ga1203.photos.1/gallery.jpg"
+        }, 
+        "created": "2024-12-04T13:31:15Z", 
+        "modified": "2024-12-13T20:29:52Z", 
+        "collection": [
+            "diof", 
+            "hh", 
+            "survey"
+        ], 
+        "creator": "Historic American Buildings Survey", 
+        "call_number": "HABS GA-2445-J", 
+        "medium_brief": "Photo(s): 3, Data Page(s): 11, Photo Caption Page(s): 2", 
+        "source_modified": "2024-12-04T13:31:00Z", 
+        "pk": "ga1203", 
+        "created_published_date": "Documentation compiled after 1933", 
+        "subjects": [
+            "domestic life", 
+            "Queen Anne Revival architectural elements", 
+            "houses"
+        ]
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 12, 
+        "medium": "8", 
+        "reproduction_number": null, 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/md0066/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/md0066/resource/"
+        }, 
+        "title": "Slicer-Shiplap House, 18 Pinkney Street, Annapolis, Anne Arundel County, MD", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/md/md0000/md0066/photos/084580pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/md/md0000/md0066/photos/084580p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/md/md0000/md0066/photos/084580p_150px.jpg"
+        }, 
+        "created": "2018-12-06T17:51:34Z", 
+        "modified": "2024-12-13T18:10:13Z", 
+        "collection": [
+            "diof", 
+            "hh", 
+            "survey"
+        ], 
+        "creator": "Historic American Buildings Survey", 
+        "call_number": "HABS MD,2-ANNA,9-", 
+        "medium_brief": "Photo(s): 8, Measured Drawing(s): 6, Data Page(s): 8, Photo Caption Page(s): 1", 
+        "source_modified": "2018-12-06T17:51:00Z", 
+        "pk": "md0066", 
+        "created_published_date": "Documentation compiled after 1933", 
+        "subjects": [
+            "houses", 
+            "stores & shops", 
+            "taverns (inns)", 
+            "domestic life"
+        ]
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 13, 
+        "medium": "52", 
+        "reproduction_number": null, 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/sc0045/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/sc0045/resource/"
+        }, 
+        "title": "Charles Edmonston House, 21 East Battery Street, Charleston, Charleston County, SC", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/sc/sc0000/sc0045/color/361739cr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/sc/sc0000/sc0045/color/361739c_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/sc/sc0000/sc0045/color/361739c_150px.jpg"
+        }, 
+        "created": "2020-03-20T20:52:30Z", 
+        "modified": "2024-12-13T18:44:30Z", 
+        "collection": [
+            "diof", 
+            "hh", 
+            "survey"
+        ], 
+        "creator": "Historic American Buildings Survey", 
+        "call_number": "HABS SC,10-CHAR,101-", 
+        "medium_brief": "Photo(s): 52, Color Transparencies: 4, Data Page(s): 9, Photo Caption Page(s): 6", 
+        "source_modified": "2020-03-20T20:52:00Z", 
+        "pk": "sc0045", 
+        "created_published_date": "Documentation compiled after 1933", 
+        "subjects": [
+            "houses"
+        ]
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 14, 
+        "medium": "5 x 7 in.", 
+        "reproduction_number": "HABS PA,36-LANC,8--2", 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/pa0528.photos.135056p/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/pa0528.photos.135056p/resource/"
+        }, 
+        "title": "2.  VIEW OF WALL ALONG WEST MIFFLIN STREET FROM END OF BUILDING. The white house in the background is the William Montgomery House, HABS No. PA-1061. - Judge Charles Smith House, 22 South Queen Street, Lancaster, Lancaster County, PA", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa0500/pa0528/photos/135056pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa0500/pa0528/photos/135056p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa0500/pa0528/photos/135056p_150px.jpg"
+        }, 
+        "created": "2016-04-16T00:00:00Z", 
+        "modified": "2016-04-16T00:00:00Z", 
+        "collection": [
+            "diof", 
+            "hh"
+        ], 
+        "creator": null, 
+        "call_number": "HABS PA,36-LANC,8--2", 
+        "medium_brief": "5 x 7 in.", 
+        "source_modified": "2016-04-16T00:00:00Z", 
+        "pk": "pa0528.photos.135056p", 
+        "created_published_date": "", 
+        "subjects": null
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 15, 
+        "medium": "10", 
+        "reproduction_number": null, 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/wi0046/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/wi0046/resource/"
+        }, 
+        "title": "Lloyd R. Smith House, 2220 North Terrace Avenue, Milwaukee, Milwaukee County, WI", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wi/wi0000/wi0046/photos/170645pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wi/wi0000/wi0046/photos/170645p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wi/wi0000/wi0046/photos/170645p_150px.jpg"
+        }, 
+        "created": "2021-12-08T05:17:13Z", 
+        "modified": "2024-12-13T19:04:42Z", 
+        "collection": [
+            "diof", 
+            "hh", 
+            "survey"
+        ], 
+        "creator": "Historic American Buildings Survey", 
+        "call_number": "HABS WIS,40-MILWA,36-", 
+        "medium_brief": "Photo(s): 10, Data Page(s): 12", 
+        "source_modified": "2021-12-08T05:17:00Z", 
+        "pk": "wi0046", 
+        "created_published_date": "Documentation compiled after 1933", 
+        "subjects": [
+            "houses", 
+            "historic house museums", 
+            "domestic life"
+        ]
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 16, 
+        "medium": "5", 
+        "reproduction_number": null, 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/md0543/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/md0543/resource/"
+        }, 
+        "title": "The Cedars, Nottingham, Anne Arundel County, MD", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/md/md0500/md0543/photos/083496pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/md/md0500/md0543/photos/083496p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/md/md0500/md0543/photos/083496p_150px.jpg"
+        }, 
+        "created": "2016-04-17T12:16:16Z", 
+        "modified": "2024-12-13T16:48:26Z", 
+        "collection": [
+            "diof", 
+            "hh", 
+            "survey"
+        ], 
+        "creator": "Historic American Buildings Survey", 
+        "call_number": "HABS MD,17-NOT,1-", 
+        "medium_brief": "Photo(s): 5, Measured Drawing(s): 9, Data Page(s): 3", 
+        "source_modified": "2016-04-17T12:16:00Z", 
+        "pk": "md0543", 
+        "created_published_date": "Documentation compiled after 1933", 
+        "subjects": [
+            "houses", 
+            "country houses"
+        ]
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 17, 
+        "medium": "18", 
+        "reproduction_number": null, 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/al0369/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/al0369/resource/"
+        }, 
+        "title": "Bluff Hall, 407 North Commissioners Avenue, Demopolis, Marengo County, AL", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0300/al0369/photos/004079pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0300/al0369/photos/004079p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0300/al0369/photos/004079p_150px.jpg"
+        }, 
+        "created": "2016-04-16T19:32:36Z", 
+        "modified": "2024-12-13T16:05:37Z", 
+        "collection": [
+            "diof", 
+            "hh", 
+            "survey"
+        ], 
+        "creator": "Historic American Buildings Survey", 
+        "call_number": "HABS ALA,46-DEMO,3-", 
+        "medium_brief": "Photo(s): 18, Data Page(s): 4, Photo Caption Page(s): 1", 
+        "source_modified": "2016-04-16T19:32:00Z", 
+        "pk": "al0369", 
+        "created_published_date": "Documentation compiled after 1933", 
+        "subjects": [
+            "houses", 
+            "outbuildings", 
+            "Greek Revival architectural elements", 
+            "carriage houses", 
+            "privies"
+        ]
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 18, 
+        "medium": "2", 
+        "reproduction_number": null, 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/nc0212/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/nc0212/resource/"
+        }, 
+        "title": "Smith House, NC Route 37, Buckland, Gates County, NC", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nc/nc0200/nc0212/photos/102155pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nc/nc0200/nc0212/photos/102155p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nc/nc0200/nc0212/photos/102155p_150px.jpg"
+        }, 
+        "created": "2016-04-17T17:12:50Z", 
+        "modified": "2024-12-13T17:02:50Z", 
+        "collection": [
+            "diof", 
+            "hh", 
+            "survey"
+        ], 
+        "creator": "Historic American Buildings Survey", 
+        "call_number": "HABS NC,37-BUCLA,1-", 
+        "medium_brief": "Photo(s): 2, Data Page(s): 2", 
+        "source_modified": "2016-04-17T17:12:00Z", 
+        "pk": "nc0212", 
+        "created_published_date": "Documentation compiled after 1933", 
+        "subjects": [
+            "houses", 
+            "wooden buildings", 
+            "outbuildings", 
+            "milk houses", 
+            "domestic life", 
+            "country life", 
+            "dairying"
+        ]
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 19, 
+        "medium": "15", 
+        "reproduction_number": null, 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/dc0422/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/dc0422/resource/"
+        }, 
+        "title": "Bodisco House, 3322 O Street, Northwest, Washington, District of Columbia, DC", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0422/color/376671cr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0422/color/376671c_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0422/color/376671c_150px.jpg"
+        }, 
+        "created": "2023-07-18T12:32:16Z", 
+        "modified": "2024-12-13T19:47:14Z", 
+        "collection": [
+            "diof", 
+            "hh", 
+            "survey"
+        ], 
+        "creator": "Historic American Buildings Survey", 
+        "call_number": "HABS DC,GEO,38-", 
+        "medium_brief": "Photo(s): 15, Color Transparencies: 9, Measured Drawing(s): 3, Data Page(s): 16, Photo Caption Page(s): 3", 
+        "source_modified": "2023-07-18T12:32:00Z", 
+        "pk": "dc0422", 
+        "created_published_date": "Documentation compiled after 1933", 
+        "subjects": [
+            "houses", 
+            "brick buildings", 
+            "domestic life", 
+            "government officials"
+        ]
+    }, 
+    {
+        "source_created": "1970-01-01T00:00:00Z", 
+        "index": 20, 
+        "medium": "1", 
+        "reproduction_number": null, 
+        "links": {
+            "item": "https://www.loc.gov/pictures/collection/hh/item/md0026/", 
+            "resource": "https://www.loc.gov/pictures/collection/hh/item/md0026/resource/"
+        }, 
+        "title": "Aunt Lucy Smith House, 160 Prince George Street, Annapolis, Anne Arundel County, MD", 
+        "image": {
+            "alt": "digitized item thumbnail", 
+            "full": "https://tile.loc.gov/storage-services/service/pnp/habshaer/md/md0000/md0026/photos/313762pr.jpg", 
+            "square": "https://tile.loc.gov/storage-services/service/pnp/habshaer/md/md0000/md0026/photos/313762p_75x75px.jpg", 
+            "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/md/md0000/md0026/photos/313762p_150px.jpg"
+        }, 
+        "created": "2016-04-16T05:13:24Z", 
+        "modified": "2024-12-13T15:33:56Z", 
+        "collection": [
+            "diof", 
+            "hh", 
+            "survey"
+        ], 
+        "creator": "Historic American Buildings Survey", 
+        "call_number": "HABS MD,2-ANNA,13-", 
+        "medium_brief": "Photo(s): 1, Data Page(s): 6", 
+        "source_modified": "2016-04-16T05:13:00Z", 
+        "pk": "md0026", 
+        "created_published_date": "Documentation compiled after 1933", 
+        "subjects": [
+            "houses", 
+            "brick buildings", 
+            "baking", 
+            "African Americans", 
+            "real estate development"
+        ]
+    }
+]}

@@ -1,0 +1,58 @@
+⨯ SqliteError: table houses has no column named source_type
+    at <unknown> (lib\db.ts:914:8)
+    at createHouse (lib\db.ts:963:3)
+    at POST (app\api\houses\route.ts:26:28)
+  912 |
+  913 |   const transaction = db.transaction(() => {
+> 914 |     db.prepare(
+      |        ^
+  915 |       `INSERT INTO houses (id, name, location, created_at, source_type, source_id, source...
+  916 |        VALUES (@id, @name, @location, @created_at, @source_type, @source_id, @source_url,...
+  917 |     ).run({ {
+  code: 'SQLITE_ERROR'
+}
+⨯ SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+⨯ SqliteError: table houses has no column named source_type
+    at <unknown> (lib\db.ts:914:8)
+    at createHouse (lib\db.ts:963:3)
+    at POST (app\api\houses\route.ts:26:28)
+  912 |
+  913 |   const transaction = db.transaction(() => {
+> 914 |     db.prepare(
+      |        ^
+  915 |       `INSERT INTO houses (id, name, location, created_at, source_type, source_id, source...
+  916 |        VALUES (@id, @name, @location, @created_at, @source_type, @source_id, @source_url,...
+  917 |     ).run({ {
+  code: 'SQLITE_ERROR'
+}
+⨯ SqliteError: table houses has no column named source_type
+    at <unknown> (lib\db.ts:914:8)
+    at createHouse (lib\db.ts:962:3)
+    at POST (app\api\houses\route.ts:26:28)
+  912 |
+  913 |   const transaction = db.transaction(() => {
+> 914 |     db.prepare(
+      |        ^
+  915 |       "INSERT INTO houses (id, name, location, created_at, source_type, source_id, source...
+  916 |     ).run({
+  917 |       id: houseId, {
+  code: 'SQLITE_ERROR'
+}
+⨯ SqliteError: table houses has no column named source_type
+    at <unknown> (lib\db.ts:914:8)
+    at createHouse (lib\db.ts:962:3)
+    at POST (app\api\houses\route.ts:26:28)
+  912 |
+  913 |   const transaction = db.transaction(() => {
+> 914 |     db.prepare(
+      |        ^
+  915 |       "INSERT INTO houses (id, name, location, created_at, source_type, source_id, source...
+  916 |     ).run({
+  917 |       id: houseId, {
+  code: 'SQLITE_ERROR'
+}
+[browser] Image with src "/uploads/0d8f8964-4600-4633-9cbe-b26cea29accb.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+^C

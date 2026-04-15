@@ -124,7 +124,9 @@ export async function generateLabelsPdf(bundle: HouseBundle) {
         objects: Array.from(objectMap.values()),
       };
     });
-    const objects = groupedObjects.flatMap((group) => group.objects);
+    const objects = groupedObjects.flatMap((group) =>
+      group.objects.map((object) => ({ ...object, roomName: group.roomName })),
+    );
 
     if (objects.length === 0) {
       addSectionTitle(doc, "No Objects Yet");
@@ -132,35 +134,60 @@ export async function generateLabelsPdf(bundle: HouseBundle) {
       return;
     }
 
-    groupedObjects.forEach((group, groupIndex) => {
-      if (group.objects.length === 0) {
-        return;
+    doc.moveDown(0.5);
+    const pageWidth = doc.page.width - doc.page.margins.left - doc.page.margins.right;
+    const cardWidth = 260;
+    const cardHeight = 120;
+    const gutter = 18;
+    const labelsPerRow = Math.max(1, Math.floor((pageWidth + gutter) / (cardWidth + gutter)));
+    let x = doc.x;
+    let y = doc.y;
+    let column = 0;
+
+    objects.forEach((object, index) => {
+      if (column >= labelsPerRow) {
+        column = 0;
+        x = doc.x;
+        y += cardHeight + gutter;
       }
 
-      if (groupIndex > 0) {
+      if (y + cardHeight > doc.page.height - doc.page.margins.bottom) {
         doc.addPage();
+        x = doc.x;
+        y = doc.y;
+        column = 0;
       }
 
-      addSectionTitle(doc, group.roomName);
+      doc.save();
+      doc.roundedRect(x, y, cardWidth, cardHeight, 14).fillColor("#fbf6f1").fill();
+      doc.fillColor("#6f2e2a").rect(x, y, 8, cardHeight).fill();
+      doc.restore();
 
-      group.objects.forEach((object, index) => {
-        if (index > 0) {
-          doc.moveDown(1.25);
-        }
-
-        doc
-          .roundedRect(doc.x, doc.y, 500, 84, 10)
-          .lineWidth(1)
-          .strokeColor("#c7b9a5")
-          .stroke();
-        doc.moveUp();
-        doc.moveDown(0.8);
-        doc.font("Helvetica-Bold").fontSize(14).fillColor("#6f2e2a").text(object.title, 62, doc.y);
-        doc.moveDown(0.3);
-        doc.font("Helvetica").fontSize(11).fillColor("#1f1a17").text(object.description, 62, doc.y, {
-          width: 456,
-        });
+      const titleTop = y + 12;
+      doc.font("Helvetica-Bold").fontSize(14).fillColor("#1f1a17").text(object.title, x + 14, titleTop, {
+        width: cardWidth - 28,
+        lineGap: 2,
       });
+
+      doc.font("Helvetica").fontSize(9).fillColor("#6f2e2a").text(object.roomName.toUpperCase(), {
+        width: cardWidth - 28,
+        lineGap: 1.5,
+      });
+
+      doc.moveDown(0.25);
+      doc.font("Helvetica").fontSize(10).fillColor("#1f1a17").text(object.description || "No description provided.", {
+        width: cardWidth - 28,
+        lineGap: 2,
+      });
+
+      doc.moveTo(x + 14, y + cardHeight - 16)
+        .lineTo(x + cardWidth - 14, y + cardHeight - 16)
+        .lineWidth(0.5)
+        .strokeColor("#d2c6b8")
+        .stroke();
+
+      x += cardWidth + gutter;
+      column += 1;
     });
   });
 }
